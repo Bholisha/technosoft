@@ -1,5 +1,6 @@
 import { SlideIn } from '../ui/SlideIn';
 import { ArrowRight, ExternalLink, Sparkles } from 'lucide-react';
+import { Link } from "react-router-dom";
 
 export function PortfolioPreview() {
   const featuredProjects = [
@@ -32,7 +33,7 @@ export function PortfolioPreview() {
   return (
     <section id="portfolio" className="py-24 bg-transparent relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        
+
         {/* Header Slide */}
         <SlideIn direction="up">
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -88,8 +89,8 @@ export function PortfolioPreview() {
                 <div className="px-6 pb-6 pt-0">
                   <div className="flex flex-wrap gap-2 pt-4 border-t border-purple-50">
                     {project.tags.map((tag, tIdx) => (
-                      <span 
-                        key={tIdx} 
+                      <span
+                        key={tIdx}
                         className="text-[11px] font-mono font-medium text-purple-700 bg-purple-50 hover:bg-purple-100 px-2.5 py-1 rounded-md border border-purple-100 transition-colors duration-200"
                       >
                         #{tag}
@@ -105,13 +106,13 @@ export function PortfolioPreview() {
         {/* CTA Button Slide */}
         <SlideIn direction="up" delay={0.3}>
           <div className="text-center">
-            <a
-              href="/portfolio"
+            <Link
+              to="/portfolio"
               className="group inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-mono text-xs font-bold transition-all duration-300 shadow-lg shadow-purple-500/25 hover-glow-purple"
             >
               <span>View All Works</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform duration-300" />
-            </a>
+            </Link>
           </div>
         </SlideIn>
 

@@ -1,5 +1,6 @@
 import { SlideIn } from '../ui/SlideIn';
 import { ShieldCheck, Award, Users, Rocket, ArrowRight } from 'lucide-react';
+import { Link } from "react-router-dom";
 
 export function AboutPreview() {
   const highlights = [
@@ -28,7 +29,7 @@ export function AboutPreview() {
   return (
     <section id="about" className="py-24 bg-transparent border-y border-purple-100/80 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        
+
         {/* Header Section - Slide Up */}
         <SlideIn direction="up">
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -68,7 +69,7 @@ export function AboutPreview() {
         {/* Metrics Bar - Slide Up */}
         <SlideIn direction="up" delay={0.3}>
           <div className="bg-purple-50/70 border border-purple-100 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-8 shadow-sm backdrop-blur-md">
-            
+
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 text-center sm:text-left w-full md:w-auto">
               <div>
                 <h4 className="text-2xl lg:text-3xl font-bold text-purple-600 font-mono">50+</h4>
@@ -85,13 +86,13 @@ export function AboutPreview() {
             </div>
 
             <div>
-              <a
-                href="/about"
+              <Link
+                to="/about"
                 className="group inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-mono text-xs font-bold transition-all duration-300 shadow-lg shadow-purple-500/20 hover-glow-purple shrink-0"
               >
                 <span>Read Full Story</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
-              </a>
+              </Link>
             </div>
 
           </div>
